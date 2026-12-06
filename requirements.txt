@@ -1,0 +1,9 @@
+# Core (algorithms use only the Python standard library: itertools, heapq, time)
+matplotlib>=3.7
+numpy>=1.24
+# Tests (NetworkX is used only as an independent reference in the tests)
+pytest>=7.0
+networkx>=3.0
+# Report generation only
+reportlab>=4.0
+Pillow>=9.0

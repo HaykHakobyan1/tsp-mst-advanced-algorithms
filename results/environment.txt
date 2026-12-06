@@ -1,0 +1,10 @@
+date: 2026-12-05 19:40:14
+python: 3.13.18
+implementation: CPython
+os: Linux 6.18.44-fc-v1252
+cpu: Intel(R) Xeon(R) Processor @ 2.30GHz
+logical_cpus: 2
+memory: 7.8 GiB
+numpy: 2.5.3
+matplotlib: 3.11.2
+networkx: 3.7
