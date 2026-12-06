@@ -5,7 +5,6 @@
 
 This project implements and compares exact and heuristic algorithms for the **Travelling Salesman Problem (TSP)** and the **Minimum Spanning Tree (MST)** problem in Python. It also analyses their complexity, measures real performance, and discusses applications in AI-based routing and network optimisation.
 
-Every algorithm is written by hand. Standard-library modules are used only as building blocks (`itertools.permutations` to generate orderings, `heapq` as the priority queue). NetworkX appears **only in the tests**, as an independent reference.
 
 ## Real-life case study
 
